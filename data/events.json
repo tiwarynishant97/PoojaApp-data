@@ -1,5 +1,5 @@
 {
-  "version": "2026.12.2",
+  "version": "2026.12.3",
   "calendarWeeks": [
     {
       "title": "This Week · 29 Nov – 5 Dec",
@@ -70,7 +70,8 @@
       "paranaTime": "21 Dec, 07:10 AM",
       "sunTimes": "07:09 / 05:28 PM",
       "significance": "Mokshada Ekadashi coincides with Gita Jayanti, commemorating the sacred discourse of the Bhagavad Gita by Lord Krishna to Arjuna at Kurukshetra. Devotees observe Ekadashi fast, offer Tulsi to Lord Vishnu, and recite the Gita.",
-      "recommendedPoojaId": "satyanarayan-puja"
+      "recommendedPoojaId": "satyanarayan-puja",
+      "imageUrl": "https://tiwarynishant97.github.io/PoojaApp-data/images/ekadashi-gita.jpg"
     },
     {
       "id": "dattatreya-jayanti",
@@ -87,7 +88,8 @@
       "paranaTime": "23 Dec, All Day",
       "sunTimes": "07:11 / 05:30 PM",
       "significance": "Margashirsha Purnima celebrates the birth of Lord Dattatreya, the unified incarnation of Brahma, Vishnu, and Shiva. Families perform Satyanarayan Katha, Gurucharitra Parayan, and evening Aarti.",
-      "recommendedPoojaId": "satyanarayan-puja"
+      "recommendedPoojaId": "satyanarayan-puja",
+      "imageUrl": "https://tiwarynishant97.github.io/PoojaApp-data/images/satyanarayan-puja.jpg"
     },
     {
       "id": "makar-sankranti",
@@ -104,7 +106,8 @@
       "paranaTime": "14 Jan, 07:15 AM – 05:45 PM",
       "sunTimes": "07:15 / 05:45 PM",
       "significance": "Makar Sankranti marks the Sun's transit into Makara (Capricorn) and the auspicious start of Uttarayana. Devotees take holy baths, offer Arghya to Surya Dev, and share sesame-jaggery (Tilgul) and Khichdi.",
-      "recommendedPoojaId": "daily-surya-puja"
+      "recommendedPoojaId": "daily-surya-puja",
+      "imageUrl": "https://tiwarynishant97.github.io/PoojaApp-data/images/makar-sankranti.jpg"
     },
     {
       "id": "pausha-putrada-ekadashi",
@@ -121,7 +124,8 @@
       "paranaTime": "19 Jan, 07:14 AM",
       "sunTimes": "07:14 / 05:49 PM",
       "significance": "Pausha Putrada Ekadashi is dedicated to Lord Vishnu for family harmony, progeny welfare, and spiritual merit. Devotees chant Vishnu Sahasranama and perform evening Deepdan.",
-      "recommendedPoojaId": "satyanarayan-puja"
+      "recommendedPoojaId": "satyanarayan-puja",
+      "imageUrl": "https://tiwarynishant97.github.io/PoojaApp-data/images/ekadashi-gita.jpg"
     },
     {
       "id": "maha-shivaratri",
@@ -138,7 +142,8 @@
       "paranaTime": "06 Mar, 12:07 – 12:56 AM",
       "sunTimes": "06:41 / 06:24 PM",
       "significance": "Maha Shivaratri honors the sacred night of Lord Shiva and Goddess Parvati. Devotees observe Nirjala or Phalahar Vrat, offer Bilva leaves and Rudrabhishek across four Prahars, and chant Om Namah Shivaya.",
-      "recommendedPoojaId": "shiv-abhishek-puja"
+      "recommendedPoojaId": "shiv-abhishek-puja",
+      "imageUrl": "https://tiwarynishant97.github.io/PoojaApp-data/images/maha-shivaratri.jpg"
     },
     {
       "id": "holi-2027",
@@ -155,7 +160,8 @@
       "paranaTime": "22 Mar Evening",
       "sunTimes": "06:22 / 06:34 PM",
       "significance": "Following Holika Dahan on Phalguna Purnima, Rangwali Holi celebrates the triumph of devotion (Bhakta Prahlad) and renewal of spring with colors, prayers, and community harmony.",
-      "recommendedPoojaId": "ganesh-puja"
+      "recommendedPoojaId": "ganesh-puja",
+      "imageUrl": "https://tiwarynishant97.github.io/PoojaApp-data/images/holi-festival.jpg"
     },
     {
       "id": "chaitra-navratri-ugadi",
@@ -172,7 +178,8 @@
       "paranaTime": "07 Apr, 06:05 – 10:17 AM",
       "sunTimes": "06:05 / 06:42 PM",
       "significance": "Chaitra Shukla Pratipada inaugurates the Hindu New Year (Vikram Samvat 2084), celebrated as Gudi Padwa and Ugadi, alongside the nine-day worship of Maa Durga beginning with Kalash Sthapana.",
-      "recommendedPoojaId": "ganesh-puja"
+      "recommendedPoojaId": "ganesh-puja",
+      "imageUrl": "https://tiwarynishant97.github.io/PoojaApp-data/images/navratri-kalash.jpg"
     },
     {
       "id": "rama-navami",
@@ -189,7 +196,8 @@
       "paranaTime": "16 Apr, 11:03 AM – 01:38 PM",
       "sunTimes": "05:56 / 06:47 PM",
       "significance": "Rama Navami celebrates the birth of Maryada Purushottam Lord Shri Rama at Ayodhya during Madhyahna (midday). Devotees recite Ramcharitmanas, Sundarkand, and perform Navratri Kanya Pujan.",
-      "recommendedPoojaId": "satyanarayan-puja"
+      "recommendedPoojaId": "satyanarayan-puja",
+      "imageUrl": "https://tiwarynishant97.github.io/PoojaApp-data/images/navratri-kalash.jpg"
     },
     {
       "id": "hanuman-jayanti",
@@ -206,7 +214,8 @@
       "paranaTime": "20 Apr, Evening",
       "sunTimes": "05:52 / 06:49 PM",
       "significance": "Chaitra Purnima marks the birth anniversary of Sankatmochan Lord Hanuman. Devotees offer sindoor, jasmine oil, and Boondi Prasad while reciting Hanuman Chalisa and Bajrang Baan.",
-      "recommendedPoojaId": "ganesh-puja"
+      "recommendedPoojaId": "ganesh-puja",
+      "imageUrl": "https://tiwarynishant97.github.io/PoojaApp-data/images/hanuman-jayanti.jpg"
     },
     {
       "id": "akshaya-tritiya",
@@ -223,7 +232,8 @@
       "paranaTime": "09 May, 05:34 AM – 12:18 PM",
       "sunTimes": "05:34 / 07:01 PM",
       "significance": "Akshaya Tritiya is an Abujha (self-auspicious) Muhurat where charitable giving, Vishnu-Lakshmi Puja, and new beginnings yield eternal (Akshaya) spiritual and material prosperity.",
-      "recommendedPoojaId": "satyanarayan-puja"
+      "recommendedPoojaId": "satyanarayan-puja",
+      "imageUrl": "https://tiwarynishant97.github.io/PoojaApp-data/images/surya-arghya.jpg"
     }
   ],
   "muhuratEntries": [

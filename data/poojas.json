@@ -7,6 +7,7 @@
       "hindiTitle": "सत्यनारायण एवं दैनिक पूजा",
       "duration": "45 min",
       "icon": "temple_hindu",
+      "imageUrl": "https://tiwarynishant97.github.io/PoojaApp-data/images/satyanarayan-puja.jpg",
       "description": "Best performed on Purnima or Ekadashi evening with family. Includes Sankalp mantra, Panchamrit offering, and Katha.",
       "samagri": [
         {
@@ -14,6 +15,7 @@
           "label": "Brass Kalash, Mango leaves & Coconut",
           "hindiLabel": "कलश, आम के पत्ते एवं नारियल",
           "quantity": "1 set",
+          "emoji": "🥥",
           "defaultChecked": true
         },
         {
@@ -21,6 +23,7 @@
           "label": "Panchamrit, Tulsi leaves & Banana",
           "hindiLabel": "पंचामृत, तुलसी दल एवं केला",
           "quantity": "1 bowl",
+          "emoji": "🍌",
           "defaultChecked": false
         },
         {
@@ -28,6 +31,7 @@
           "label": "Ghee Diya, Incense, Roli & Akshat",
           "hindiLabel": "घी दीपक, धूप, रोली एवं अक्षत",
           "quantity": "As needed",
+          "emoji": "🪔",
           "defaultChecked": false
         },
         {
@@ -35,6 +39,7 @@
           "label": "Atta Panjiri (Suji Halwa Prasad)",
           "hindiLabel": "सत्यनारायण प्रसाद (पंजीरी)",
           "quantity": "1 bowl",
+          "emoji": "🥣",
           "defaultChecked": false
         },
         {
@@ -42,6 +47,7 @@
           "label": "Yellow Marigold Garland & Lotus Flowers",
           "hindiLabel": "पीले गेंदे की माला एवं पुष्प",
           "quantity": "2 garlands",
+          "emoji": "🌼",
           "defaultChecked": false
         },
         {
@@ -49,6 +55,7 @@
           "label": "Yellow Cloth (Peetambar) & Mouli Thread",
           "hindiLabel": "पीला वस्त्र एवं कलावा (मौली)",
           "quantity": "1 each",
+          "emoji": "🧵",
           "defaultChecked": false
         }
       ],
@@ -105,6 +112,7 @@
       "hindiTitle": "श्री गणेश पूजा विधि",
       "duration": "25 min",
       "icon": "self_improvement",
+      "imageUrl": "https://tiwarynishant97.github.io/PoojaApp-data/images/ganesh-puja.jpg",
       "description": "Begin auspicious milestones and daily worship by invoking Vighnaharta Ganesha with Durva grass, Modak, and Sankalp.",
       "samagri": [
         {
@@ -112,6 +120,7 @@
           "label": "Fresh 21 Durva Grass Blades",
           "hindiLabel": "२१ दूर्वा दल",
           "quantity": "21 blades",
+          "emoji": "🌿",
           "defaultChecked": true
         },
         {
@@ -119,6 +128,7 @@
           "label": "Modak or Besan Ladoo Bhog",
           "hindiLabel": "मोदक अथवा बेसन लड्डू",
           "quantity": "5 pieces",
+          "emoji": "🍬",
           "defaultChecked": false
         },
         {
@@ -126,6 +136,7 @@
           "label": "Red Sindoor, Chandan & Akshat",
           "hindiLabel": "सिंदूर, चंदन एवं अक्षत",
           "quantity": "1 set",
+          "emoji": "🔴",
           "defaultChecked": false
         },
         {
@@ -133,6 +144,7 @@
           "label": "Red Hibiscus (Gudhal) Flowers",
           "hindiLabel": "लाल गुड़हल के पुष्प",
           "quantity": "5 flowers",
+          "emoji": "🌺",
           "defaultChecked": false
         },
         {
@@ -140,6 +152,7 @@
           "label": "Brass Ghee Lamp & Camphor (Karpur)",
           "hindiLabel": "घी दीपक एवं कपूर",
           "quantity": "1 diya",
+          "emoji": "🪔",
           "defaultChecked": false
         }
       ],
@@ -185,6 +198,7 @@
       "hindiTitle": "रुद्राभिषेक एवं शिव पूजा",
       "duration": "35 min",
       "icon": "water_drop",
+      "imageUrl": "https://tiwarynishant97.github.io/PoojaApp-data/images/rudrabhishek-puja.jpg",
       "description": "Sacred Shivling Abhishek performed on Pradosh, Monday, or Maha Shivaratri with Gangajal, Panchamrit, and Bilva leaves.",
       "samagri": [
         {
@@ -192,6 +206,7 @@
           "label": "Fresh Bilva (Bel) Tri-leaf Patra",
           "hindiLabel": "ताजे बेलपत्र (त्रिदल)",
           "quantity": "11 leaves",
+          "emoji": "🍃",
           "defaultChecked": true
         },
         {
@@ -199,6 +214,7 @@
           "label": "Copper Lota with Gangajal & Raw Milk",
           "hindiLabel": "तांबे के लोटे में गंगाजल एवं कच्चा दूध",
           "quantity": "1 lota",
+          "emoji": "🏺",
           "defaultChecked": false
         },
         {
@@ -206,6 +222,7 @@
           "label": "Bhasma (Vibhuti) & White Chandan",
           "hindiLabel": "भस्म (विभूति) एवं श्वेत चंदन",
           "quantity": "1 pack",
+          "emoji": "🤍",
           "defaultChecked": false
         },
         {
@@ -213,6 +230,7 @@
           "label": "Dhatura, White Flowers & Akshat",
           "hindiLabel": "धतूरा, श्वेत पुष्प एवं अक्षत",
           "quantity": "As needed",
+          "emoji": "🌸",
           "defaultChecked": false
         }
       ],
@@ -258,6 +276,7 @@
       "hindiTitle": "प्रातः सूर्य अर्घ्य एवं दैनिक पूजा",
       "duration": "15 min",
       "icon": "home",
+      "imageUrl": "https://tiwarynishant97.github.io/PoojaApp-data/images/surya-arghya.jpg",
       "description": "Morning Surya Arghya and daily home altar worship ideal for Makar Sankranti, Sundays, and everyday morning routine.",
       "samagri": [
         {
@@ -265,6 +284,7 @@
           "label": "Copper Kalash with Clean Water",
           "hindiLabel": "तांबे के लोटे में शुद्ध जल",
           "quantity": "1 lota",
+          "emoji": "🏺",
           "defaultChecked": true
         },
         {
@@ -272,6 +292,7 @@
           "label": "Roli (Kumkum), Akshat & Red Flower",
           "hindiLabel": "रोली, अक्षत एवं लाल पुष्प",
           "quantity": "1 pinch",
+          "emoji": "🌺",
           "defaultChecked": false
         },
         {
@@ -279,6 +300,7 @@
           "label": "Morning Ghee Diya & Agarbatti",
           "hindiLabel": "प्रातः घी दीपक एवं धूप",
           "quantity": "1 diya",
+          "emoji": "🪔",
           "defaultChecked": false
         }
       ],
