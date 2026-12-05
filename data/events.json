@@ -1,0 +1,391 @@
+{
+  "version": "2026.12",
+  "calendarWeeks": [
+    {
+      "title": "This Week · 29 Nov – 5 Dec",
+      "hindu": "मार्गशीर्ष कृष्ण / शुक्ल पक्ष · २०८३",
+      "days": [
+        { "num": 29, "month": "Nov", "fest": null },
+        { "num": 30, "month": "Nov", "fest": null },
+        { "num": 1, "month": "Dec", "fest": "Kalabhairav Jayanti" },
+        { "num": 2, "month": "Dec", "fest": "Vivah & Grih Pravesh" },
+        { "num": 3, "month": "Dec", "fest": "Vivah & Grih Pravesh" },
+        { "num": 4, "month": "Dec", "today": true, "fest": "Utpanna Ekadashi · Today" },
+        { "num": 5, "month": "Dec", "fest": "Shubh Vivah Muhurat" }
+      ]
+    },
+    {
+      "title": "Next Week · 6 Dec – 12 Dec",
+      "hindu": "मार्गशीर्ष शुक्ल पक्ष · २०८३",
+      "days": [
+        { "num": 6, "month": "Dec", "fest": "Ravi Pradosh · Vivah" },
+        { "num": 7, "month": "Dec", "fest": "Masik Shivaratri" },
+        { "num": 8, "month": "Dec", "fest": "Margashirsha Amavasya" },
+        { "num": 9, "month": "Dec", "fest": null },
+        { "num": 10, "month": "Dec", "fest": null },
+        { "num": 11, "month": "Dec", "fest": "Vivah & Grih Pravesh" },
+        { "num": 12, "month": "Dec", "fest": "Vivah & Grih Pravesh" }
+      ]
+    },
+    {
+      "title": "13 Dec – 19 Dec 2026",
+      "hindu": "मार्गशीर्ष शुक्ल पक्ष · २०८३",
+      "days": [
+        { "num": 13, "month": "Dec", "fest": "Vinayaka Chaturthi" },
+        { "num": 14, "month": "Dec", "fest": "Vivah Panchami" },
+        { "num": 15, "month": "Dec", "fest": null },
+        { "num": 16, "month": "Dec", "fest": "Dhanu Sankranti" },
+        { "num": 17, "month": "Dec", "fest": null },
+        { "num": 18, "month": "Dec", "fest": "Grih Pravesh Muhurat" },
+        { "num": 19, "month": "Dec", "fest": "Grih Pravesh Muhurat" }
+      ]
+    },
+    {
+      "title": "20 Dec – 26 Dec 2026",
+      "hindu": "मार्गशीर्ष शुक्ल / पौष · २०८३",
+      "days": [
+        { "num": 20, "month": "Dec", "fest": "Mokshada Ekadashi · Gita Jayanti" },
+        { "num": 21, "month": "Dec", "fest": null },
+        { "num": 22, "month": "Dec", "fest": null },
+        { "num": 23, "month": "Dec", "fest": "Dattatreya Jayanti · Purnima" },
+        { "num": 24, "month": "Dec", "fest": null },
+        { "num": 25, "month": "Dec", "fest": null },
+        { "num": 26, "month": "Dec", "fest": "Sankashti Chaturthi" }
+      ]
+    }
+  ],
+  "festivals": [
+    {
+      "id": "mokshada-ekadashi",
+      "day": "20",
+      "month": "DEC",
+      "fullDate": "Sun, 20 Dec 2026",
+      "countdown": "Dec 20",
+      "title": "Mokshada Ekadashi · Gita Jayanti",
+      "hindiTitle": "मोक्षदा एकादशी · गीता जयंती · मार्गशीर्ष शुक्ल",
+      "homeSub": "मोक्षदा एकादशी · गीता जयंती",
+      "brahmaMuhurat": "05:19 – 06:14 AM",
+      "abhijitMuhurat": "11:58 – 12:39 PM",
+      "paranaLabel": "Ekadashi Parana",
+      "paranaTime": "21 Dec, 07:10 AM",
+      "sunTimes": "07:09 / 05:28 PM",
+      "significance": "Mokshada Ekadashi coincides with Gita Jayanti, commemorating the sacred discourse of the Bhagavad Gita by Lord Krishna to Arjuna at Kurukshetra. Devotees observe Ekadashi fast, offer Tulsi to Lord Vishnu, and recite the Gita.",
+      "recommendedPoojaId": "satyanarayan-puja"
+    },
+    {
+      "id": "dattatreya-jayanti",
+      "day": "23",
+      "month": "DEC",
+      "fullDate": "Wed, 23 Dec 2026",
+      "countdown": "Dec 23",
+      "title": "Dattatreya Jayanti",
+      "hindiTitle": "दत्तात्रेय जयंती · मार्गशीर्ष पूर्णिमा",
+      "homeSub": "दत्तात्रेय जयंती · मार्गशीर्ष पूर्णिमा",
+      "brahmaMuhurat": "05:21 – 06:16 AM",
+      "abhijitMuhurat": "11:59 – 12:41 PM",
+      "paranaLabel": "Purnima Tithi",
+      "paranaTime": "23 Dec, All Day",
+      "sunTimes": "07:11 / 05:30 PM",
+      "significance": "Margashirsha Purnima celebrates the birth of Lord Dattatreya, the unified incarnation of Brahma, Vishnu, and Shiva. Families perform Satyanarayan Katha, Gurucharitra Parayan, and evening Aarti.",
+      "recommendedPoojaId": "satyanarayan-puja"
+    },
+    {
+      "id": "makar-sankranti",
+      "day": "14",
+      "month": "JAN",
+      "fullDate": "Thu, 14 Jan 2027",
+      "countdown": "Jan 14",
+      "title": "Makar Sankranti · Pongal",
+      "hindiTitle": "मकर संक्रांति · उत्तरायण पुण्यकाल",
+      "homeSub": "मकर संक्रांति · सूर्य उत्तरायण",
+      "brahmaMuhurat": "05:27 – 06:21 AM",
+      "abhijitMuhurat": "12:09 – 12:51 PM",
+      "paranaLabel": "Punya Kaal",
+      "paranaTime": "14 Jan, 07:15 AM – 05:45 PM",
+      "sunTimes": "07:15 / 05:45 PM",
+      "significance": "Makar Sankranti marks the Sun's transit into Makara (Capricorn) and the auspicious start of Uttarayana. Devotees take holy baths, offer Arghya to Surya Dev, and share sesame-jaggery (Tilgul) and Khichdi.",
+      "recommendedPoojaId": "daily-surya-puja"
+    },
+    {
+      "id": "pausha-putrada-ekadashi",
+      "day": "18",
+      "month": "JAN",
+      "fullDate": "Mon, 18 Jan 2027",
+      "countdown": "Jan 18",
+      "title": "Pausha Putrada Ekadashi",
+      "hindiTitle": "पौष पुत्रदा एकादशी · शुक्ल पक्ष",
+      "homeSub": "पौष पुत्रदा एकादशी व्रत",
+      "brahmaMuhurat": "05:27 – 06:21 AM",
+      "abhijitMuhurat": "12:10 – 12:53 PM",
+      "paranaLabel": "Ekadashi Parana",
+      "paranaTime": "19 Jan, 07:14 AM",
+      "sunTimes": "07:14 / 05:49 PM",
+      "significance": "Pausha Putrada Ekadashi is dedicated to Lord Vishnu for family harmony, progeny welfare, and spiritual merit. Devotees chant Vishnu Sahasranama and perform evening Deepdan.",
+      "recommendedPoojaId": "satyanarayan-puja"
+    },
+    {
+      "id": "maha-shivaratri",
+      "day": "06",
+      "month": "MAR",
+      "fullDate": "Sat, 6 Mar 2027",
+      "countdown": "Mar 6",
+      "title": "Maha Shivaratri",
+      "hindiTitle": "महाशिवरात्रि · फाल्गुन कृष्ण चतुर्दशी",
+      "homeSub": "महाशिवरात्रि · निशिता पूजा",
+      "brahmaMuhurat": "05:03 – 05:52 AM",
+      "abhijitMuhurat": "12:09 – 12:56 PM",
+      "paranaLabel": "Nishita Kaal",
+      "paranaTime": "06 Mar, 12:07 – 12:56 AM",
+      "sunTimes": "06:41 / 06:24 PM",
+      "significance": "Maha Shivaratri honors the sacred night of Lord Shiva and Goddess Parvati. Devotees observe Nirjala or Phalahar Vrat, offer Bilva leaves and Rudrabhishek across four Prahars, and chant Om Namah Shivaya.",
+      "recommendedPoojaId": "shiv-abhishek-puja"
+    },
+    {
+      "id": "holi-2027",
+      "day": "23",
+      "month": "MAR",
+      "fullDate": "Tue, 23 Mar 2027",
+      "countdown": "Mar 23",
+      "title": "Holi · Rangwali Holi",
+      "hindiTitle": "होली · चैत्र कृष्ण प्रतिपदा",
+      "homeSub": "रंगवाली होली · वसंतोत्सव",
+      "brahmaMuhurat": "04:48 – 05:36 AM",
+      "abhijitMuhurat": "12:04 – 12:52 PM",
+      "paranaLabel": "Holika Dahan",
+      "paranaTime": "22 Mar Evening",
+      "sunTimes": "06:22 / 06:34 PM",
+      "significance": "Following Holika Dahan on Phalguna Purnima, Rangwali Holi celebrates the triumph of devotion (Bhakta Prahlad) and renewal of spring with colors, prayers, and community harmony.",
+      "recommendedPoojaId": "ganesh-puja"
+    },
+    {
+      "id": "chaitra-navratri-ugadi",
+      "day": "07",
+      "month": "APR",
+      "fullDate": "Wed, 7 Apr 2027",
+      "countdown": "Apr 7",
+      "title": "Chaitra Navratri · Gudi Padwa",
+      "hindiTitle": "चैत्र नवरात्रि · गुड़ी पड़वा · विक्रम संवत् २०८४",
+      "homeSub": "चैत्र नवरात्रि · नव संवत्सर",
+      "brahmaMuhurat": "04:33 – 05:19 AM",
+      "abhijitMuhurat": "11:58 – 12:48 PM",
+      "paranaLabel": "Ghatasthapana",
+      "paranaTime": "07 Apr, 06:05 – 10:17 AM",
+      "sunTimes": "06:05 / 06:42 PM",
+      "significance": "Chaitra Shukla Pratipada inaugurates the Hindu New Year (Vikram Samvat 2084), celebrated as Gudi Padwa and Ugadi, alongside the nine-day worship of Maa Durga beginning with Kalash Sthapana.",
+      "recommendedPoojaId": "ganesh-puja"
+    },
+    {
+      "id": "rama-navami",
+      "day": "16",
+      "month": "APR",
+      "fullDate": "Fri, 16 Apr 2027",
+      "countdown": "Apr 16",
+      "title": "Rama Navami",
+      "hindiTitle": "श्री राम नवमी · चैत्र शुक्ल नवमी",
+      "homeSub": "श्री राम जन्मोत्सव · मध्याह्न पूजा",
+      "brahmaMuhurat": "04:25 – 05:10 AM",
+      "abhijitMuhurat": "11:55 – 12:46 PM",
+      "paranaLabel": "Madhyahna Puja",
+      "paranaTime": "16 Apr, 11:03 AM – 01:38 PM",
+      "sunTimes": "05:56 / 06:47 PM",
+      "significance": "Rama Navami celebrates the birth of Maryada Purushottam Lord Shri Rama at Ayodhya during Madhyahna (midday). Devotees recite Ramcharitmanas, Sundarkand, and perform Navratri Kanya Pujan.",
+      "recommendedPoojaId": "satyanarayan-puja"
+    },
+    {
+      "id": "hanuman-jayanti",
+      "day": "20",
+      "month": "APR",
+      "fullDate": "Tue, 20 Apr 2027",
+      "countdown": "Apr 20",
+      "title": "Hanuman Jayanti",
+      "hindiTitle": "श्री हनुमान जयंती · चैत्र पूर्णिमा",
+      "homeSub": "श्री हनुमान जयंती · चालीसा पाठ",
+      "brahmaMuhurat": "04:21 – 05:06 AM",
+      "abhijitMuhurat": "11:54 – 12:45 PM",
+      "paranaLabel": "Purnima Tithi",
+      "paranaTime": "20 Apr, Evening",
+      "sunTimes": "05:52 / 06:49 PM",
+      "significance": "Chaitra Purnima marks the birth anniversary of Sankatmochan Lord Hanuman. Devotees offer sindoor, jasmine oil, and Boondi Prasad while reciting Hanuman Chalisa and Bajrang Baan.",
+      "recommendedPoojaId": "ganesh-puja"
+    },
+    {
+      "id": "akshaya-tritiya",
+      "day": "09",
+      "month": "MAY",
+      "fullDate": "Sun, 9 May 2027",
+      "countdown": "May 9",
+      "title": "Akshaya Tritiya",
+      "hindiTitle": "अक्षय तृतीया · वैशाख शुक्ल तृतीया",
+      "homeSub": "अक्षय तृतीया · स्वयं सिद्ध मुहूर्त",
+      "brahmaMuhurat": "04:08 – 04:52 AM",
+      "abhijitMuhurat": "11:51 – 12:44 PM",
+      "paranaLabel": "Puja Muhurat",
+      "paranaTime": "09 May, 05:34 AM – 12:18 PM",
+      "sunTimes": "05:34 / 07:01 PM",
+      "significance": "Akshaya Tritiya is an Abujha (self-auspicious) Muhurat where charitable giving, Vishnu-Lakshmi Puja, and new beginnings yield eternal (Akshaya) spiritual and material prosperity.",
+      "recommendedPoojaId": "satyanarayan-puja"
+    }
+  ],
+  "muhuratEntries": [
+    {
+      "id": "m-2026-12-05-marriage",
+      "occasion": "marriage",
+      "day": "05",
+      "month": "DEC",
+      "categoryLabel": "Marriage · विवाह मुहूर्त",
+      "dateText": "Sat, 5 Dec 2026",
+      "tithiNakshatra": "मार्गशीर्ष कृष्ण एकादशी · हस्त नक्षत्र",
+      "timing": "07:00 – 10:15 AM"
+    },
+    {
+      "id": "m-2026-12-06-marriage",
+      "occasion": "marriage",
+      "day": "06",
+      "month": "DEC",
+      "categoryLabel": "Marriage · विवाह मुहूर्त",
+      "dateText": "Sun, 6 Dec 2026",
+      "tithiNakshatra": "मार्गशीर्ष कृष्ण द्वादशी · चित्रा नक्षत्र",
+      "timing": "07:01 – 09:45 AM"
+    },
+    {
+      "id": "m-2026-12-11-marriage",
+      "occasion": "marriage",
+      "day": "11",
+      "month": "DEC",
+      "categoryLabel": "Marriage · विवाह मुहूर्त",
+      "dateText": "Fri, 11 Dec 2026",
+      "tithiNakshatra": "मार्गशीर्ष शुक्ल द्वितीया · पूर्वाषाढा",
+      "timing": "07:04 – 11:20 AM"
+    },
+    {
+      "id": "m-2026-12-12-marriage",
+      "occasion": "marriage",
+      "day": "12",
+      "month": "DEC",
+      "categoryLabel": "Marriage · विवाह मुहूर्त",
+      "dateText": "Sat, 12 Dec 2026",
+      "tithiNakshatra": "मार्गशीर्ष शुक्ल तृतीया · उत्तराषाढा",
+      "timing": "07:05 – 10:40 AM"
+    },
+    {
+      "id": "m-2027-01-15-marriage",
+      "occasion": "marriage",
+      "day": "15",
+      "month": "JAN",
+      "categoryLabel": "Marriage · विवाह मुहूर्त",
+      "dateText": "Fri, 15 Jan 2027",
+      "tithiNakshatra": "पौष शुक्ल अष्टमी · अश्विनी नक्षत्र",
+      "timing": "07:15 – 11:30 AM"
+    },
+    {
+      "id": "m-2027-01-18-marriage",
+      "occasion": "marriage",
+      "day": "18",
+      "month": "JAN",
+      "categoryLabel": "Marriage · विवाह मुहूर्त",
+      "dateText": "Mon, 18 Jan 2027",
+      "tithiNakshatra": "पौष शुक्ल एकादशी · रोहिणी नक्षत्र",
+      "timing": "07:14 – 10:50 AM"
+    },
+    {
+      "id": "m-2026-12-11-grih",
+      "occasion": "grih-pravesh",
+      "day": "11",
+      "month": "DEC",
+      "categoryLabel": "Grih Pravesh · गृह प्रवेश",
+      "dateText": "Fri, 11 Dec 2026",
+      "tithiNakshatra": "मार्गशीर्ष शुक्ल द्वितीया · उत्तराषाढा",
+      "timing": "07:04 – 11:15 AM"
+    },
+    {
+      "id": "m-2026-12-12-grih",
+      "occasion": "grih-pravesh",
+      "day": "12",
+      "month": "DEC",
+      "categoryLabel": "Grih Pravesh · गृह प्रवेश",
+      "dateText": "Sat, 12 Dec 2026",
+      "tithiNakshatra": "मार्गशीर्ष शुक्ल तृतीया · श्रवण नक्षत्र",
+      "timing": "07:05 – 10:30 AM"
+    },
+    {
+      "id": "m-2026-12-18-grih",
+      "occasion": "grih-pravesh",
+      "day": "18",
+      "month": "DEC",
+      "categoryLabel": "Grih Pravesh · गृह प्रवेश",
+      "dateText": "Fri, 18 Dec 2026",
+      "tithiNakshatra": "मार्गशीर्ष शुक्ल नवमी · रेवती नक्षत्र",
+      "timing": "07:08 – 11:05 AM"
+    },
+    {
+      "id": "m-2026-12-19-grih",
+      "occasion": "grih-pravesh",
+      "day": "19",
+      "month": "DEC",
+      "categoryLabel": "Grih Pravesh · गृह प्रवेश",
+      "dateText": "Sat, 19 Dec 2026",
+      "tithiNakshatra": "मार्गशीर्ष शुक्ल दशमी · अश्विनी नक्षत्र",
+      "timing": "07:09 – 10:45 AM"
+    },
+    {
+      "id": "m-2026-12-30-grih",
+      "occasion": "grih-pravesh",
+      "day": "30",
+      "month": "DEC",
+      "categoryLabel": "Grih Pravesh · गृह प्रवेश",
+      "dateText": "Wed, 30 Dec 2026",
+      "tithiNakshatra": "पौष कृष्ण सप्तमी · हस्त नक्षत्र",
+      "timing": "07:13 – 11:20 AM"
+    },
+    {
+      "id": "m-2026-12-07-vehicle",
+      "occasion": "vehicle",
+      "day": "07",
+      "month": "DEC",
+      "categoryLabel": "Vehicle · वाहन क्रय मुहूर्त",
+      "dateText": "Mon, 7 Dec 2026",
+      "tithiNakshatra": "मार्गशीर्ष कृष्ण त्रयोदशी · स्वाती नक्षत्र",
+      "timing": "10:15 AM – 01:40 PM"
+    },
+    {
+      "id": "m-2026-12-14-vehicle",
+      "occasion": "vehicle",
+      "day": "14",
+      "month": "DEC",
+      "categoryLabel": "Vehicle · वाहन क्रय मुहूर्त",
+      "dateText": "Mon, 14 Dec 2026",
+      "tithiNakshatra": "विवाह पंचमी · श्रवण नक्षत्र",
+      "timing": "09:30 AM – 12:45 PM"
+    },
+    {
+      "id": "m-2026-12-10-naamkaran",
+      "occasion": "naamkaran",
+      "day": "10",
+      "month": "DEC",
+      "categoryLabel": "Naamkaran · नामकरण संस्कार",
+      "dateText": "Thu, 10 Dec 2026",
+      "tithiNakshatra": "मार्गशीर्ष शुक्ल प्रतिपदा · मूल नक्षत्र",
+      "timing": "07:30 – 10:10 AM"
+    },
+    {
+      "id": "m-2026-12-21-naamkaran",
+      "occasion": "naamkaran",
+      "day": "21",
+      "month": "DEC",
+      "categoryLabel": "Naamkaran · नामकरण संस्कार",
+      "dateText": "Mon, 21 Dec 2026",
+      "tithiNakshatra": "मार्गशीर्ष शुक्ल द्वादशी · भरणी नक्षत्र",
+      "timing": "07:15 – 10:25 AM"
+    },
+    {
+      "id": "m-2027-01-20-bhumi",
+      "occasion": "bhumi-pujan",
+      "day": "20",
+      "month": "JAN",
+      "categoryLabel": "Bhumi Pujan · भूमि पूजन",
+      "dateText": "Wed, 20 Jan 2027",
+      "tithiNakshatra": "पौष शुक्ल त्रयोदशी · मृगशिरा नक्षत्र",
+      "timing": "07:20 – 10:40 AM"
+    }
+  ]
+}

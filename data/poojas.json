@@ -1,0 +1,311 @@
+{
+  "version": "2026.12",
+  "poojas": [
+    {
+      "id": "satyanarayan-puja",
+      "title": "Satyanarayan Puja",
+      "hindiTitle": "सत्यनारायण एवं दैनिक पूजा",
+      "duration": "45 min",
+      "icon": "temple_hindu",
+      "description": "Best performed on Purnima or Ekadashi evening with family. Includes Sankalp mantra, Panchamrit offering, and Katha.",
+      "samagri": [
+        {
+          "id": "satya-kalash",
+          "label": "Brass Kalash, Mango leaves & Coconut",
+          "hindiLabel": "कलश, आम के पत्ते एवं नारियल",
+          "quantity": "1 set",
+          "defaultChecked": true
+        },
+        {
+          "id": "satya-panchamrit",
+          "label": "Panchamrit, Tulsi leaves & Banana",
+          "hindiLabel": "पंचामृत, तुलसी दल एवं केला",
+          "quantity": "1 bowl",
+          "defaultChecked": false
+        },
+        {
+          "id": "satya-diya",
+          "label": "Ghee Diya, Incense, Roli & Akshat",
+          "hindiLabel": "घी दीपक, धूप, रोली एवं अक्षत",
+          "quantity": "As needed",
+          "defaultChecked": false
+        },
+        {
+          "id": "satya-prasad",
+          "label": "Atta Panjiri (Suji Halwa Prasad)",
+          "hindiLabel": "सत्यनारायण प्रसाद (पंजीरी)",
+          "quantity": "1 bowl",
+          "defaultChecked": false
+        },
+        {
+          "id": "satya-flowers",
+          "label": "Yellow Marigold Garland & Lotus Flowers",
+          "hindiLabel": "पीले गेंदे की माला एवं पुष्प",
+          "quantity": "2 garlands",
+          "defaultChecked": false
+        },
+        {
+          "id": "satya-vastra",
+          "label": "Yellow Cloth (Peetambar) & Mouli Thread",
+          "hindiLabel": "पीला वस्त्र एवं कलावा (मौली)",
+          "quantity": "1 each",
+          "defaultChecked": false
+        }
+      ],
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Aachaman & Sankalp",
+          "hindiTitle": "आचमन एवं संकल्प",
+          "isSankalp": true,
+          "mantra": "ॐ विष्णवे नमः। मम {NAME} नाम्नः {GOTRA} गोत्रोत्पन्नस्य आत्मनः श्रुतिस्मृतिपुराणोक्त फलप्राप्त्यर्थं श्रीसत्यनारायण प्रीत्यर्थं पूजनमहं करिष्ये॥",
+          "transliteration": "Om Vishnave Namah. Mama {NAME} namnah {GOTRA} gotrotpannasya atmanah shruti-smriti-puranokta phala-praptyartham Shri Satyanarayan prityartham pujanam aham karishye.",
+          "instructions": "Sip sacred water (Aachaman) three times for purification. Hold Akshat (unbroken rice), water, and a flower in your right palm while reciting your personalized Sankalp with Name and Gotra.",
+          "audioKey": "puja_mantra_bell",
+          "audioUrl": ""
+        },
+        {
+          "stepNumber": 2,
+          "title": "Ganesh & Kalash Sthapana",
+          "hindiTitle": "गणेश एवं कलश स्थापना",
+          "isSankalp": false,
+          "mantra": "वक्रतुण्ड महाकाय सूर्यकोटि समप्रभ। निर्विघ्नं कुरु मे देव सर्वकार्येषु सर्वदा॥",
+          "transliteration": "Vakratunda Mahakaya Suryakoti Samaprabha. Nirvighnam Kuru Me Deva Sarva-Karyeshu Sarvada.",
+          "instructions": "Offer Chandan, Akshat, and Durva grass to Lord Ganesha first. Place the brass Kalash on rice grains with mango leaves and coconut, then invoke all sacred rivers.",
+          "audioKey": "sukhkarta_dukhharta",
+          "audioUrl": ""
+        },
+        {
+          "stepNumber": 3,
+          "title": "Vishnu Avahan & Panchamrit Snan",
+          "hindiTitle": "विष्णु आवाहन एवं पंचामृत स्नान",
+          "isSankalp": false,
+          "mantra": "शान्ताकारं भुजगशयनं पद्मनाभं सुरेशं विश्वाधारं गगनसदृशं मेघवर्णं शुभाङ्गम्॥",
+          "transliteration": "Shantakaram Bhujagashayanam Padmanabham Suresham, Vishwadharam Gaganasadrisham Meghavarnam Shubhangam.",
+          "instructions": "Invoke Lord Satyanarayan onto the Peetambar-draped altar. Offer Panchamrit followed by pure water, then apply Chandan, Roli, Tulsi leaves, and yellow flowers.",
+          "audioKey": "puja_mantra_bell",
+          "audioUrl": ""
+        },
+        {
+          "stepNumber": 4,
+          "title": "Satyanarayan Katha & Aarti",
+          "hindiTitle": "सत्यनारायण कथा एवं आरती",
+          "isSankalp": false,
+          "mantra": "ॐ जय जगदीश हरे, स्वामी जय जगदीश हरे। भक्त जनों के संकट, क्षण में दूर करे॥",
+          "transliteration": "Om Jai Jagdish Hare, Swami Jai Jagdish Hare. Bhakt jano ke sankat, kshan mein door kare.",
+          "instructions": "Recite the five chapters of the Satyanarayan Katha with family, offer Atta Panjiri and banana prasad with Tulsi, and conclude with standing Karpur Aarti and bell.",
+          "audioKey": "om_jai_jagdish",
+          "audioUrl": ""
+        }
+      ]
+    },
+    {
+      "id": "ganesh-puja",
+      "title": "Ganesh Puja",
+      "hindiTitle": "श्री गणेश पूजा विधि",
+      "duration": "25 min",
+      "icon": "self_improvement",
+      "description": "Begin auspicious milestones and daily worship by invoking Vighnaharta Ganesha with Durva grass, Modak, and Sankalp.",
+      "samagri": [
+        {
+          "id": "ganesh-durva",
+          "label": "Fresh 21 Durva Grass Blades",
+          "hindiLabel": "२१ दूर्वा दल",
+          "quantity": "21 blades",
+          "defaultChecked": true
+        },
+        {
+          "id": "ganesh-modak",
+          "label": "Modak or Besan Ladoo Bhog",
+          "hindiLabel": "मोदक अथवा बेसन लड्डू",
+          "quantity": "5 pieces",
+          "defaultChecked": false
+        },
+        {
+          "id": "ganesh-sindoor",
+          "label": "Red Sindoor, Chandan & Akshat",
+          "hindiLabel": "सिंदूर, चंदन एवं अक्षत",
+          "quantity": "1 set",
+          "defaultChecked": false
+        },
+        {
+          "id": "ganesh-hibiscus",
+          "label": "Red Hibiscus (Gudhal) Flowers",
+          "hindiLabel": "लाल गुड़हल के पुष्प",
+          "quantity": "5 flowers",
+          "defaultChecked": false
+        },
+        {
+          "id": "ganesh-diya",
+          "label": "Brass Ghee Lamp & Camphor (Karpur)",
+          "hindiLabel": "घी दीपक एवं कपूर",
+          "quantity": "1 diya",
+          "defaultChecked": false
+        }
+      ],
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Pavitrikaran & Sankalp",
+          "hindiTitle": "पवित्रीकरण एवं संकल्प",
+          "isSankalp": true,
+          "mantra": "ॐ गणपतये नमः। मम {NAME} नाम्नः {GOTRA} गोत्रोत्पन्नस्य सकलविघ्ननिवारणार्थं श्रीमहागणपति पूजनमहं करिष्ये॥",
+          "transliteration": "Om Ganapataye Namah. Mama {NAME} namnah {GOTRA} gotrotpannasya sakala-vighna-nivaranartham Shri Mahaganapati pujanam aham karishye.",
+          "instructions": "Light the ghee lamp and sprinkle water with a flower. Hold Akshat and water in your right hand while taking the Sankalp using your saved Name and Gotra.",
+          "audioKey": "puja_mantra_bell",
+          "audioUrl": ""
+        },
+        {
+          "stepNumber": 2,
+          "title": "Dhyana & Durva Samarpan",
+          "hindiTitle": "ध्यान एवं दूर्वा समर्पण",
+          "isSankalp": false,
+          "mantra": "गजाननं भूतगणादिसेवितं कपित्थजम्बूफलचारुभक्षणम्। उमासुतं शोकविनाशकारकं नमामि विघ्नेश्वरपादपङ्कजम्॥",
+          "transliteration": "Gajananam Bhuta-Ganadi-Sevitam Kapittha-Jambu-Phala-Charu-Bhakshanam. Umasutam Shoka-Vinasha-Karakam Namami Vighneshwara-Pada-Pankajam.",
+          "instructions": "Apply red Sindoor and Chandan tilak to Lord Ganesha. Offer 21 blades of fresh Durva grass and red hibiscus flowers while chanting Om Gam Ganapataye Namah.",
+          "audioKey": "puja_mantra_bell",
+          "audioUrl": ""
+        },
+        {
+          "stepNumber": 3,
+          "title": "Modak Naivedya & Ganesh Aarti",
+          "hindiTitle": "मोदक नैवेद्य एवं गणेश आरती",
+          "isSankalp": false,
+          "mantra": "सुखकर्ता दुखहर्ता वार्ता विघ्नाची। नुरवी पुरवी प्रेम कृपा जयाची॥",
+          "transliteration": "Sukhkarta Dukhharta Varta Vighnachi. Nuravi Puravi Prem Krupa Jayachi.",
+          "instructions": "Offer Modak or Besan Ladoo as Naivedya, wave the lit camphor lamp clockwise in circular motion during Ganesh Aarti, and bow for blessings.",
+          "audioKey": "sukhkarta_dukhharta",
+          "audioUrl": ""
+        }
+      ]
+    },
+    {
+      "id": "shiv-abhishek-puja",
+      "title": "Rudrabhishek Puja",
+      "hindiTitle": "रुद्राभिषेक एवं शिव पूजा",
+      "duration": "35 min",
+      "icon": "water_drop",
+      "description": "Sacred Shivling Abhishek performed on Pradosh, Monday, or Maha Shivaratri with Gangajal, Panchamrit, and Bilva leaves.",
+      "samagri": [
+        {
+          "id": "shiv-bilva",
+          "label": "Fresh Bilva (Bel) Tri-leaf Patra",
+          "hindiLabel": "ताजे बेलपत्र (त्रिदल)",
+          "quantity": "11 leaves",
+          "defaultChecked": true
+        },
+        {
+          "id": "shiv-jal",
+          "label": "Copper Lota with Gangajal & Raw Milk",
+          "hindiLabel": "तांबे के लोटे में गंगाजल एवं कच्चा दूध",
+          "quantity": "1 lota",
+          "defaultChecked": false
+        },
+        {
+          "id": "shiv-bhasma",
+          "label": "Bhasma (Vibhuti) & White Chandan",
+          "hindiLabel": "भस्म (विभूति) एवं श्वेत चंदन",
+          "quantity": "1 pack",
+          "defaultChecked": false
+        },
+        {
+          "id": "shiv-dhatura",
+          "label": "Dhatura, White Flowers & Akshat",
+          "hindiLabel": "धतूरा, श्वेत पुष्प एवं अक्षत",
+          "quantity": "As needed",
+          "defaultChecked": false
+        }
+      ],
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Shiv Sankalp",
+          "hindiTitle": "शिव पूजन संकल्प",
+          "isSankalp": true,
+          "mantra": "ॐ नमः शिवाय। मम {NAME} नाम्नः {GOTRA} गोत्रोत्पन्नस्य सकलदोषशमनार्थं श्रीसाम्बसदाशिव प्रीत्यर्थं रुद्राभिषेकं करिष्ये॥",
+          "transliteration": "Om Namah Shivaya. Mama {NAME} namnah {GOTRA} gotrotpannasya sakala-dosha-shamanartham Shri Samba-Sadashiva prityartham Rudrabhishekam karishye.",
+          "instructions": "Face North while seated before the Shivling. Hold unbroken rice and water in your right palm and offer the Sankalp.",
+          "audioKey": "puja_mantra_bell",
+          "audioUrl": ""
+        },
+        {
+          "stepNumber": 2,
+          "title": "Jal & Panchamrit Abhishek",
+          "hindiTitle": "जल एवं पंचामृत अभिषेक",
+          "isSankalp": false,
+          "mantra": "त्र्यम्बकं यजामहे सुगन्धिं पुष्टिवर्धनम्। उर्वारुकमिव बन्धनान्मृत्योर्मुक्षीय माऽमृतात्॥",
+          "transliteration": "Tryambakam Yajamahe Sugandhim Pushtivardhanam. Urvarukamiva Bandhanan Mrityormukshiya Mamritat.",
+          "instructions": "Pour a slow, continuous stream of water, raw milk, and Gangajal over the Shivling while chanting Om Namah Shivaya or Mahamrityunjaya Mantra.",
+          "audioKey": "puja_mantra_bell",
+          "audioUrl": ""
+        },
+        {
+          "stepNumber": 3,
+          "title": "Bilva Samarpan & Shiva Aarti",
+          "hindiTitle": "बेलपत्र अर्पण एवं शिव आरती",
+          "isSankalp": false,
+          "mantra": "ॐ जय शिव ओंकारा, स्वामी जय शिव ओंकारा। ब्रह्मा विष्णु सदाशिव अर्धांगी धारा॥",
+          "transliteration": "Om Jai Shiv Omkara, Swami Jai Shiv Omkara. Brahma Vishnu Sadashiva Ardhangi Dhara.",
+          "instructions": "Apply Tripundra with Bhasma/Chandan, offer Bilva leaves smooth-side down, and conclude with Karpur Gauram and Shiva Aarti.",
+          "audioKey": "om_jai_shiv_omkara",
+          "audioUrl": ""
+        }
+      ]
+    },
+    {
+      "id": "daily-surya-puja",
+      "title": "Surya Arghya Puja",
+      "hindiTitle": "प्रातः सूर्य अर्घ्य एवं दैनिक पूजा",
+      "duration": "15 min",
+      "icon": "home",
+      "description": "Morning Surya Arghya and daily home altar worship ideal for Makar Sankranti, Sundays, and everyday morning routine.",
+      "samagri": [
+        {
+          "id": "surya-lota",
+          "label": "Copper Kalash with Clean Water",
+          "hindiLabel": "तांबे के लोटे में शुद्ध जल",
+          "quantity": "1 lota",
+          "defaultChecked": true
+        },
+        {
+          "id": "surya-kumkum",
+          "label": "Roli (Kumkum), Akshat & Red Flower",
+          "hindiLabel": "रोली, अक्षत एवं लाल पुष्प",
+          "quantity": "1 pinch",
+          "defaultChecked": false
+        },
+        {
+          "id": "surya-diya",
+          "label": "Morning Ghee Diya & Agarbatti",
+          "hindiLabel": "प्रातः घी दीपक एवं धूप",
+          "quantity": "1 diya",
+          "defaultChecked": false
+        }
+      ],
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Morning Sankalp",
+          "hindiTitle": "प्रातःकालीन संकल्प",
+          "isSankalp": true,
+          "mantra": "ॐ आदित्याय नमः। मम {NAME} नाम्नः {GOTRA} गोत्रोत्पन्नस्य आरोग्यायुःप्राप्त्यर्थं श्रीसूर्यनारायण पूजनं करिष्ये॥",
+          "transliteration": "Om Adityaya Namah. Mama {NAME} namnah {GOTRA} gotrotpannasya arogya-ayuh-praptyartham Shri Suryanarayana pujanam karishye.",
+          "instructions": "Stand facing East at sunrise with a copper vessel filled with clean water, a pinch of Roli, Akshat, and a red flower.",
+          "audioKey": "puja_mantra_bell",
+          "audioUrl": ""
+        },
+        {
+          "stepNumber": 2,
+          "title": "Surya Arghya & Gayatri",
+          "hindiTitle": "सूर्य अर्घ्य एवं गायत्री जप",
+          "isSankalp": false,
+          "mantra": "ॐ घृणिः सूर्याय नमः। एहि सूर्य सहस्रांशो तेजोराशे जगत्पते। अनुकम्पय मां भक्त्या गृहाणार्घ्यं दिवाकर॥",
+          "transliteration": "Om Ghrinih Suryaya Namah. Ehi Surya Sahasramsho Tejorashay Jagatpate. Anukampaya Mam Bhaktya Grihanarghyam Divakara.",
+          "instructions": "Pour water steadily from the copper lota into a clean copper plate or plant pot while gazing gently through the stream toward the rising sun.",
+          "audioKey": "raghupati_raghav",
+          "audioUrl": ""
+        }
+      ]
+    }
+  ]
+}

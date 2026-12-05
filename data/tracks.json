@@ -1,0 +1,55 @@
+{
+  "version": "2026.12",
+  "tracks": [
+    {
+      "id": "om-jai-jagdish",
+      "category": "aarti",
+      "title": "Om Jai Jagdish Hare",
+      "sub": "ॐ जय जगदीश हरे · Vishnu Aarti",
+      "listSub": "ॐ जय जगदीश हरे",
+      "displayDuration": "00:24",
+      "audioKey": "om_jai_jagdish",
+      "audioUrl": ""
+    },
+    {
+      "id": "sukhkarta-dukhharta",
+      "category": "aarti",
+      "title": "Sukhkarta Dukhharta",
+      "sub": "सुखकर्ता दुखहर्ता · Ganesh Aarti",
+      "listSub": "सुखकर्ता दुखहर्ता · गणेश आरती",
+      "displayDuration": "00:22",
+      "audioKey": "sukhkarta_dukhharta",
+      "audioUrl": ""
+    },
+    {
+      "id": "om-jai-shiv-omkara",
+      "category": "aarti",
+      "title": "Om Jai Shiv Omkara",
+      "sub": "ॐ जय शिव ओंकारा · Shiva Aarti",
+      "listSub": "ॐ जय शिव ओंकारा",
+      "displayDuration": "00:24",
+      "audioKey": "om_jai_shiv_omkara",
+      "audioUrl": ""
+    },
+    {
+      "id": "achyutam-keshavam",
+      "category": "bhajan",
+      "title": "Achyutam Keshavam",
+      "sub": "अच्युतं केशवम् · Krishna Bhajan",
+      "listSub": "अच्युतं केशवम् कृष्ण दामोदरम्",
+      "displayDuration": "00:24",
+      "audioKey": "achyutam_keshavam",
+      "audioUrl": ""
+    },
+    {
+      "id": "raghupati-raghav",
+      "category": "bhajan",
+      "title": "Raghupati Raghav Raja Ram",
+      "sub": "रघुपति राघव राजा राम · Ram Dhun",
+      "listSub": "रघुपति राघव राजा राम",
+      "displayDuration": "00:24",
+      "audioKey": "raghupati_raghav",
+      "audioUrl": ""
+    }
+  ]
+}
