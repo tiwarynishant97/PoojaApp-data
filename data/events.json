@@ -1,5 +1,5 @@
 {
-  "version": "2026.12",
+  "version": "2026.12.2",
   "calendarWeeks": [
     {
       "title": "This Week · 29 Nov – 5 Dec",
@@ -386,6 +386,66 @@
       "dateText": "Wed, 20 Jan 2027",
       "tithiNakshatra": "पौष शुक्ल त्रयोदशी · मृगशिरा नक्षत्र",
       "timing": "07:20 – 10:40 AM"
+    },
+    {
+      "id": "m-2027-01-24-marriage",
+      "occasion": "marriage",
+      "day": "24",
+      "month": "JAN",
+      "categoryLabel": "Marriage · विवाह मुहूर्त",
+      "dateText": "Sun, 24 Jan 2027",
+      "tithiNakshatra": "माघ कृष्ण द्वितीया · मघा नक्षत्र",
+      "timing": "07:13 – 11:05 AM"
+    },
+    {
+      "id": "m-2027-02-02-marriage",
+      "occasion": "marriage",
+      "day": "02",
+      "month": "FEB",
+      "categoryLabel": "Marriage · विवाह मुहूर्त",
+      "dateText": "Tue, 2 Feb 2027",
+      "tithiNakshatra": "माघ कृष्ण एकादशी · ज्येष्ठा नक्षत्र",
+      "timing": "07:09 – 10:45 AM"
+    },
+    {
+      "id": "m-2027-02-09-marriage",
+      "occasion": "marriage",
+      "day": "09",
+      "month": "FEB",
+      "categoryLabel": "Marriage · विवाह मुहूर्त",
+      "dateText": "Tue, 9 Feb 2027",
+      "tithiNakshatra": "माघ शुक्ल तृतीया · उत्तराभाद्रपद",
+      "timing": "07:04 – 11:10 AM"
+    },
+    {
+      "id": "m-2027-02-14-marriage",
+      "occasion": "marriage",
+      "day": "14",
+      "month": "FEB",
+      "categoryLabel": "Marriage · विवाह मुहूर्त",
+      "dateText": "Sun, 14 Feb 2027",
+      "tithiNakshatra": "माघ शुक्ल अष्टमी · रोहिणी नक्षत्र",
+      "timing": "07:00 – 10:35 AM"
+    },
+    {
+      "id": "m-2027-02-21-marriage",
+      "occasion": "marriage",
+      "day": "21",
+      "month": "FEB",
+      "categoryLabel": "Marriage · विवाह मुहूर्त",
+      "dateText": "Sun, 21 Feb 2027",
+      "tithiNakshatra": "फाल्गुन कृष्ण प्रतिपदा · उत्तराफाल्गुनी",
+      "timing": "06:54 – 10:50 AM"
+    },
+    {
+      "id": "m-2027-02-26-marriage",
+      "occasion": "marriage",
+      "day": "26",
+      "month": "FEB",
+      "categoryLabel": "Marriage · विवाह मुहूर्त",
+      "dateText": "Fri, 26 Feb 2027",
+      "tithiNakshatra": "फाल्गुन कृष्ण षष्ठी · स्वाती नक्षत्र",
+      "timing": "06:49 – 10:25 AM"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "version": "2026.12",
+  "version": "2026.12.2",
   "prayers": [
     {
       "id": "hanuman-chalisa",
@@ -14,218 +14,261 @@
           "badge": "Doha · दोहा १",
           "tag": "Opening",
           "hi": "श्रीगुरु चरन सरोज रज, निज मनु मुकुरु सुधारि।\nबरनउँ रघुबर बिमल जसु, जो दायकु फल चारि॥",
+          "hiMeaning": "श्री गुरु महाराज के चरण-कमलों की धूलि से अपने मन रूपी दर्पण को पवित्र करके मैं श्री रघुवीर के निर्मल यश का वर्णन करता हूँ, जो धर्म, अर्थ, काम और मोक्ष—चारों फल देने वाला है।",
           "en": "Cleansing the mirror of my mind with the dust of the Guru's lotus feet, I describe the pure glory of Shri Raghuvar, bestower of the four fruits of life."
         },
         {
           "badge": "Doha · दोहा २",
           "tag": "Invocation",
           "hi": "बुद्धिहीन तनु जानिके, सुमिरौं पवन-कुमार।\nबल बुद्धि बिद्या देहु मोहिं, हरहु कलेस बिकार॥",
+          "hiMeaning": "स्वयं को बुद्धिहीन जानकर मैं पवनपुत्र श्री हनुमान जी का स्मरण करता हूँ। हे प्रभु! मुझे बल, बुद्धि और विद्या प्रदान करें तथा मेरे सभी क्लेश और विकार दूर करें।",
           "en": "Knowing my body and intellect to be limited, I meditate upon Pavan-Kumar. Grant me strength, wisdom, and knowledge, and remove all afflictions and impurities."
         },
         {
           "badge": "Chaupai · चौपाई १",
           "hi": "जय हनुमान ज्ञान गुन सागर।\nजय कपीस तिहुँ लोक उजागर॥",
+          "hiMeaning": "हे ज्ञान और गुणों के सागर श्री हनुमान जी, आपकी जय हो। तीनों लोकों में अपनी कीर्ति से उजाला फैलाने वाले हे कपीश्वर, आपकी जय हो।",
           "en": "Victory to Lord Hanuman, ocean of wisdom and virtue; victory to the Lord of Vanaras, illuminator of the three worlds."
         },
         {
           "badge": "Chaupai · चौपाई २",
           "hi": "राम दूत अतुलित बल धामा।\nअंजनि-पुत्र पवनसुत नामा॥",
+          "hiMeaning": "आप श्री राम के दूत और अतुलनीय बल के धाम हैं। आप माता अंजनी के पुत्र और पवनसुत नाम से प्रसिद्ध हैं।",
           "en": "Messenger of Lord Rama, abode of immeasurable strength, known as the son of Anjani and Pavan (the Wind)."
         },
         {
           "badge": "Chaupai · चौपाई ३",
           "hi": "महाबीर बिक्रम बजरंगी।\nकुमति निवार सुमति के संगी॥",
+          "hiMeaning": "हे महावीर, आप अत्यंत पराक्रमी और वज्र के समान अंगों वाले हैं। आप कुबुद्धि को दूर करके सद्बुद्धि प्रदान करने वाले हैं।",
           "en": "Great hero of mighty valor with limbs as strong as Indra's thunderbolt, dispeller of evil thoughts and companion of pure wisdom."
         },
         {
           "badge": "Chaupai · चौपाई ४",
           "hi": "कंचन बरन बिराज सुबेसा।\nकानन कुंडल कुंचित केसा॥",
+          "hiMeaning": "आपका वर्ण स्वर्ण के समान तेजस्वी और वेश अत्यंत सुंदर है। आपके कानों में कुंडल और सिर पर घुँघराले केश सुशोभित हैं।",
           "en": "Golden-complexioned and radiantly attired, wearing gleaming earrings and adorned with curly locks."
         },
         {
           "badge": "Chaupai · चौपाई ५",
           "hi": "हाथ बज्र औ ध्वजा बिराजै।\nकाँधे मूँज जनेऊ साजै॥",
+          "hiMeaning": "आपके हाथों में वज्र और विजय-ध्वजा सुशोभित है तथा कंधे पर मूँज का पवित्र जनेऊ शोभा पाता है।",
           "en": "Holding the mace and the victory banner in your hands, with the sacred munja grass thread gracing your shoulder."
         },
         {
           "badge": "Chaupai · चौपाई ६",
           "hi": "संकर सुवन केसरीनंदन।\nतेज प्रताप महा जग बंदन॥",
+          "hiMeaning": "हे शंकर के अवतार और केसरी के नंदन, आपके महान तेज और प्रताप की सारा संसार वंदना करता है।",
           "en": "Incarnation of Lord Shiva and beloved son of Kesari, whose radiant majesty is revered across the entire universe."
         },
         {
           "badge": "Chaupai · चौपाई ७",
           "hi": "बिद्यावान गुनी अति चातुर।\nराम काज करिबे को आतुर॥",
+          "hiMeaning": "आप समस्त विद्याओं से पूर्ण, गुणवान और अत्यंत चतुर हैं तथा श्री रामचंद्र जी का कार्य करने के लिए सदैव तत्पर रहते हैं।",
           "en": "Supremely learned, virtuous, and discerning, ever eager to fulfill the sacred mission of Lord Rama."
         },
         {
           "badge": "Chaupai · चौपाई ८",
           "hi": "प्रभु चरित्र सुनिबे को रसिया।\nराम लखन सीता मन बसिया॥",
+          "hiMeaning": "आप प्रभु श्री राम की लीला सुनने में आनंदित रहते हैं। श्री राम, लक्ष्मण और माता सीता सदैव आपके हृदय में निवास करते हैं।",
           "en": "Delighting in listening to the divine deeds of the Lord, with Rama, Lakshmana, and Sita dwelling perpetually in your heart."
         },
         {
           "badge": "Chaupai · चौपाई ९",
           "hi": "सूक्ष्म रूप धरि सियहिं दिखावा।\nबिकट रूप धरि लंक जरावा॥",
+          "hiMeaning": "आपने अत्यंत छोटा रूप धारण कर माता सीता को दर्शन दिए और भयंकर रूप धारण कर लंका नगरी को जला दिया।",
           "en": "Assuming a diminutive form you appeared before Mother Sita, and taking a fearsome form you set Lanka ablaze."
         },
         {
           "badge": "Chaupai · चौपाई १०",
           "hi": "भीम रूप धरि असुर सँहारे।\nरामचंद्र के काज सँवारे॥",
+          "hiMeaning": "आपने विशाल रूप धारण कर राक्षसों का संहार किया और श्री रामचंद्र जी के सभी कार्य पूर्ण किए।",
           "en": "Assuming a colossal form you vanquished the demons and accomplished the noble tasks of Lord Ramachandra."
         },
         {
           "badge": "Chaupai · चौपाई ११",
           "hi": "लाय सजीवन लखन जियाये।\nश्रीरघुबीर हरषि उर लाये॥",
+          "hiMeaning": "संजीवनी बूटी लाकर आपने लक्ष्मण जी के प्राण बचाए, जिससे प्रसन्न होकर श्री रघुवीर ने आपको हृदय से लगा लिया।",
           "en": "Bringing the Sanjeevani herb you revived Lakshmana, and Shri Raghuveer embraced you to His heart with joy."
         },
         {
           "badge": "Chaupai · चौपाई १२",
           "hi": "रघुपति कीन्ही बहुत बड़ाई।\nतुम मम प्रिय भरतहि सम भाई॥",
+          "hiMeaning": "श्री रघुनाथ जी ने आपकी बहुत प्रशंसा की और कहा कि तुम मुझे अपने भाई भरत के समान अत्यंत प्रिय हो।",
           "en": "Raghupati praised you greatly, declaring: 'You are as dear to Me as My own brother Bharata.'"
         },
         {
           "badge": "Chaupai · चौपाई १३",
           "hi": "सहस बदन तुम्हरो जस गावैं।\nअस कहि श्रीपति कंठ लगावैं॥",
+          "hiMeaning": "हजारों मुख वाले शेषनाग भी तुम्हारा यश गाते हैं—ऐसा कहकर लक्ष्मीपति श्री राम ने आपको गले से लगा लिया।",
           "en": "'Sheshanaga of a thousand mouths sings your glory,' saying thus the Lord of Lakshmi clasped you to His bosom."
         },
         {
           "badge": "Chaupai · चौपाई १४",
           "hi": "सनकादिक ब्रह्मादि मुनीसा।\nनारद सारद सहित अहीसा॥",
+          "hiMeaning": "सनकादि ऋषि, ब्रह्मा आदि देवता, मुनीश्वर, देवर्षि नारद, माँ सरस्वती और शेषनाग—",
           "en": "Sanaka and the sages, Brahma and the great seers, Narada, Goddess Saraswati, and the king of serpents—"
         },
         {
           "badge": "Chaupai · चौपाई १५",
           "hi": "जम कुबेर दिगपाल जहाँ ते।\nकबि कोबिद कहि सके कहाँ ते॥",
+          "hiMeaning": "यमराज, कुबेर, सभी दिक्पाल, कवि और विद्वान भी आपके गुणों का पूर्ण वर्णन करने में समर्थ नहीं हैं।",
           "en": "Yama, Kubera, and the guardians of the directions—how could poets or scholars ever fully describe your greatness?"
         },
         {
           "badge": "Chaupai · चौपाई १६",
           "hi": "तुम उपकार सुग्रीवहिं कीन्हा।\nराम मिलाय राज पद दीन्हा॥",
+          "hiMeaning": "आपने सुग्रीव पर बड़ा उपकार किया—उन्हें श्री राम से मिलाकर किष्किंधा का राजपद दिलवाया।",
           "en": "You rendered great service to Sugriva by uniting him with Lord Rama and restoring him to kingship."
         },
         {
           "badge": "Chaupai · चौपाई १७",
           "hi": "तुम्हरो मंत्र बिभीषन माना।\nलंकेस्वर भए सब जग जाना॥",
+          "hiMeaning": "आपके उपदेश को विभीषण ने माना और वे लंका के राजा बने, यह सारा संसार जानता है।",
           "en": "Vibhishana heeded your wise counsel and became the sovereign of Lanka, as the whole world knows."
         },
         {
           "badge": "Chaupai · चौपाई १८",
           "hi": "जुग सहस्र जोजन पर भानू।\nलील्यो ताहि मधुर फल जानू॥",
+          "hiMeaning": "जो सूर्य युग सहस्र योजन की दूरी पर स्थित है, उसे आपने बचपन में ही मीठा फल समझकर निगल लिया था।",
           "en": "Though the Sun stood thousands of yojanas away, you leaped and swallowed it, mistaking it for a sweet fruit."
         },
         {
           "badge": "Chaupai · चौपाई १९",
           "hi": "प्रभु मुद्रिका मेलि मुख माहीं।\nजलधि लाँघि गये अचरज नाहीं॥",
+          "hiMeaning": "प्रभु श्री राम की मुद्रिका मुँह में रखकर आप विशाल समुद्र को लाँघ गए, इसमें कोई आश्चर्य की बात नहीं है।",
           "en": "Carrying the Lord's signet ring in your mouth, you leaped across the vast ocean—no wonder at all for you."
         },
         {
           "badge": "Chaupai · चौपाई २०",
           "hi": "दुर्गम काज जगत के जेते।\nसुगम अनुग्रह तुम्हरे तेते॥",
+          "hiMeaning": "संसार के जितने भी कठिन से कठिन कार्य हैं, वे आपकी कृपा से अत्यंत सरल हो जाते हैं।",
           "en": "All the most arduous tasks in this world become effortless through your compassionate grace."
         },
         {
           "badge": "Chaupai · चौपाई २१",
           "hi": "राम दुआरे तुम रखवारे।\nहोत न आज्ञा बिनु पैसारे॥",
+          "hiMeaning": "आप श्री राम के द्वार के रक्षक हैं; आपकी आज्ञा के बिना प्रभु के धाम में कोई प्रवेश नहीं कर सकता।",
           "en": "You are the guardian at Lord Rama's gateway; none can enter His divine presence without your permission."
         },
         {
           "badge": "Chaupai · चौपाई २२",
           "hi": "सब सुख लहै तुम्हारी सरना।\nतुम रक्षक काहू को डर ना॥",
+          "hiMeaning": "आपकी शरण में आने वाला भक्त सभी सुख प्राप्त करता है। जब आप रक्षक हैं, तो किसी का क्या भय?",
           "en": "All true happiness is attained in your refuge; with you as protector, whom need one ever fear?"
         },
         {
           "badge": "Chaupai · चौपाई २३",
           "hi": "आपन तेज सम्हारो आपै।\nतीनों लोक हाँक तें काँपै॥",
+          "hiMeaning": "आप अपने अपार तेज को स्वयं ही संभाल सकते हैं; आपकी एक गर्जना से तीनों लोक काँप उठते हैं।",
           "en": "Only you yourself can contain your boundless energy; all three worlds tremble at your mighty roar."
         },
         {
           "badge": "Chaupai · चौपाई २४",
           "hi": "भूत पिसाच निकट नहिं आवै।\nमहाबीर जब नाम सुनावै॥",
+          "hiMeaning": "जब आपका महावीर नाम लिया जाता है, तो कोई भी भूत-पिशाच या नकारात्मक शक्ति पास नहीं आ सकती।",
           "en": "No negative forces or spirits dare come near when one utters the sacred name of Mahavir."
         },
         {
           "badge": "Chaupai · चौपाई २५",
           "hi": "नासै रोग हरै सब पीरा।\nजपत निरंतर हनुमत बीरा॥",
+          "hiMeaning": "वीर हनुमान जी का निरंतर नाम जप करने से सभी रोग नष्ट हो जाते हैं और समस्त पीड़ा दूर हो जाती है।",
           "en": "Diseases vanish and all pain is removed for one who constantly chants the name of brave Hanuman."
         },
         {
           "badge": "Chaupai · चौपाई २६",
           "hi": "संकट तें हनुमान छुड़ावै।\nमन क्रम बचन ध्यान जो लावै॥",
+          "hiMeaning": "जो व्यक्ति मन, कर्म और वचन से आपका ध्यान लगाता है, श्री हनुमान जी उसे हर संकट से छुड़ा लेते हैं।",
           "en": "Hanuman rescues from every calamity those who meditate upon him in thought, deed, and speech."
         },
         {
           "badge": "Chaupai · चौपाई २७",
           "hi": "सब पर राम तपस्वी राजा।\nतिन के काज सकल तुम साजा॥",
+          "hiMeaning": "सभी देवताओं में श्रेष्ठ तपस्वी राजा श्री राम हैं, और उनके भी सभी कार्य आपने ही सँवारे हैं।",
           "en": "Supreme above all is Lord Rama, the ascetic King, yet you carried out every one of His mighty endeavors."
         },
         {
           "badge": "Chaupai · चौपाई २८",
           "hi": "और मनोरथ जो कोई लावै।\nसोइ अमित जीवन फल पावै॥",
+          "hiMeaning": "जो कोई भी सच्चे मन से अपनी इच्छा लेकर आपकी शरण में आता है, उसे अनंत और श्रेष्ठ जीवन-फल प्राप्त होता है।",
           "en": "Whoever brings any sincere wish to you receives the boundless, fulfilling fruit of life."
         },
         {
           "badge": "Chaupai · चौपाई २९",
           "hi": "चारों जुग परताप तुम्हारा।\nहै परसिद्ध जगत उजियारा॥",
+          "hiMeaning": "सतयुग, त्रेता, द्वापर और कलियुग—चारों युगों में आपका प्रताप प्रसिद्ध है और सारा जगत उससे प्रकाशित है।",
           "en": "Across all four Yugas shines your glory, famed far and wide as a beacon illuminating the world."
         },
         {
           "badge": "Chaupai · चौपाई ३०",
           "hi": "साधु संत के तुम रखवारे।\nअसुर निकंदन राम दुलारे॥",
+          "hiMeaning": "आप साधु-संतों के रक्षक, दुष्ट असुरों का नाश करने वाले और श्री राम के अत्यंत प्यारे भक्त हैं।",
           "en": "Guardian of saints and sages, destroyer of demonic forces, and beloved devotee of Lord Rama."
         },
         {
           "badge": "Chaupai · चौपाई ३१",
           "hi": "अष्ट सिद्धि नौ निधि के दाता।\nअस बर दीन जानकी माता॥",
+          "hiMeaning": "माता जानकी ने आपको यह वरदान दिया कि आप भक्तों को आठों सिद्धियाँ और नौ निधियाँ प्रदान करने वाले होंगे।",
           "en": "Bestower of the eight Siddhis and nine Nidhis—such was the boon granted to you by Mother Janaki."
         },
         {
           "badge": "Chaupai · चौपाई ३२",
           "hi": "राम रसायन तुम्हरे पासा।\nसदा रहो रघुपति के दासा॥",
+          "hiMeaning": "आपके पास श्री राम नाम रूपी अमर रसायन है; आप सदैव श्री रघुनाथ जी के प्रिय सेवक बने रहते हैं।",
           "en": "You hold the divine elixir of Rama's devotion; may you forever remain the humble servant of Raghupati."
         },
         {
           "badge": "Chaupai · चौपाई ३३",
           "hi": "तुम्हरे भजन राम को पावै।\nजनम जनम के दुख बिसरावै॥",
+          "hiMeaning": "आपका भजन करने से साधक श्री राम को प्राप्त कर लेता है और जन्म-जन्मांतर के दुःखों से मुक्त हो जाता है।",
           "en": "Through devotion to you one attains Lord Rama and forgets the sorrows of countless lifetimes."
         },
         {
           "badge": "Chaupai · चौपाई ३४",
           "hi": "अंत काल रघुबर पुर जाई।\nजहाँ जन्म हरि-भक्त कहाई॥",
+          "hiMeaning": "अंत समय में भक्त श्री राम के परम धाम को जाता है और जहाँ भी जन्म लेता है, वहाँ हरि का भक्त कहलाता है।",
           "en": "At life's end, the devotee reaches Raghuvar's abode, or wherever reborn, is known as a devotee of Hari."
         },
         {
           "badge": "Chaupai · चौपाई ३५",
           "hi": "और देवता चित्त न धरई।\nहनुमत सेइ सर्ब सुख करई॥",
+          "hiMeaning": "मन को अन्यत्र भटकाए बिना केवल श्री हनुमान जी की सेवा करने से मनुष्य को समस्त सुखों की प्राप्ति होती है।",
           "en": "Without letting the mind waver elsewhere, serving Hanuman brings every lasting joy."
         },
         {
           "badge": "Chaupai · चौपाई ३६",
           "hi": "संकट कटै मिटै सब पीरा।\nजो सुमिरै हनुमत बलबीरा॥",
+          "hiMeaning": "जो बलवान वीर हनुमान जी का स्मरण करता है, उसके सभी संकट कट जाते हैं और हर प्रकार की पीड़ा मिट जाती है।",
           "en": "All troubles are severed and every pain erased for whoever remembers mighty, valiant Hanuman."
         },
         {
           "badge": "Chaupai · चौपाई ३७",
           "hi": "जै जै जै हनुमान गोसाईं।\nकृपा करहु गुरुदेव की नाईं॥",
+          "hiMeaning": "हे स्वामी हनुमान जी, आपकी जय हो, जय हो, जय हो! आप मुझ पर सद्गुरु की भाँति अपनी कृपा बरसाएँ।",
           "en": "Victory, victory, victory to Lord Hanuman! Shower your grace upon me like the supreme Guru."
         },
         {
           "badge": "Chaupai · चौपाई ३८",
           "hi": "जो सत बार पाठ कर कोई।\nछूटहि बंदि महा सुख होई॥",
+          "hiMeaning": "जो कोई इस चालीसा का सौ बार श्रद्धा से पाठ करता है, वह सभी बंधनों से छूटकर महासुख प्राप्त करता है।",
           "en": "Whoever recites this Chalisa a hundred times is freed from bondage and attains supreme bliss."
         },
         {
           "badge": "Chaupai · चौपाई ३९",
           "hi": "जो यह पढ़ै हनुमान चालीसा।\nहोय सिद्धि साखी गौरीसा॥",
+          "hiMeaning": "जो इस हनुमान चालीसा का पाठ करता है, उसे निश्चित ही सिद्धि प्राप्त होती है—इसके साक्षी स्वयं भगवान शिव हैं।",
           "en": "Whoever reads this Hanuman Chalisa attains spiritual fulfillment—Lord Shiva himself stands witness."
         },
         {
           "badge": "Chaupai · चौपाई ४०",
           "hi": "तुलसीदास सदा हरि चेरा।\nकीजै नाथ हृदय महँ डेरा॥",
+          "hiMeaning": "गोस्वामी तुलसीदास जी कहते हैं—मैं सदैव श्री हरि का दास हूँ। हे नाथ, आप मेरे हृदय में सदा निवास करें।",
           "en": "Tulsidas is ever the humble servant of Hari; O Lord, please make Your eternal home in my heart."
         },
         {
           "badge": "Doha · समापन दोहा",
           "tag": "Closing",
           "hi": "पवनतनय संकट हरन, मंगल मूरति रूप।\nराम लखन सीता सहित, हृदय बसहु सुर भूप॥",
+          "hiMeaning": "हे पवनपुत्र, संकटों को हरने वाले और मंगल के स्वरूप श्री हनुमान जी! आप श्री राम, लक्ष्मण और माता सीता सहित सदैव मेरे हृदय में निवास करें।",
           "en": "O Son of the Wind, remover of sorrows and embodiment of auspiciousness, together with Rama, Lakshmana, and Sita, dwell forever in my heart, O Sovereign of the Devas."
         }
       ]
@@ -243,17 +286,20 @@
           "badge": "Mahamantra · महामंत्र",
           "tag": "Rigveda 3.62.10",
           "hi": "ॐ भूर्भुवः स्वः।\nतत्सवितुर्वरेण्यं भर्गो देवस्य धीमहि।\nधियो यो नः प्रचोदयात्॥",
+          "hiMeaning": "हम उन प्राणस्वरूप, दुःखनाशक, सुखस्वरूप, श्रेष्ठ, तेजस्वी, पापनाशक देवस्वरूप परमात्मा का ध्यान करते हैं। वे परमात्मा हमारी बुद्धि को सन्मार्ग की ओर प्रेरित करें।",
           "en": "We meditate upon the radiant divine light of Savitr, the Creator of the physical, subtle, and celestial realms. May that supreme brilliance illuminate and inspire our intellect."
         },
         {
           "badge": "Dhyana · ध्यान श्लोक",
           "hi": "मुक्ताविद्रुमहेमनीलधवलच्छायैर्मुखैस्त्रीक्षणैर्।\nयुक्तामिन्दुनिबद्धरत्नमुकुटां तत्त्वार्थवर्णात्मिकाम्॥",
+          "hiMeaning": "मोती, मूंगा, स्वर्ण, नीलम और श्वेत आभा वाले पाँच मुखों व त्रिनेत्रों से युक्त, मस्तक पर चंद्रमा और रत्नजड़ित मुकुट धारण करने वाली माँ गायत्री का हम ध्यान करते हैं।",
           "en": "We contemplate Goddess Gayatri with five radiant faces shimmering like pearl, coral, gold, sapphire, and crystal, crowned with a jeweled diadem bearing the crescent moon."
         },
         {
           "badge": "Prarthana · प्रार्थना",
           "tag": "Closing",
           "hi": "गायत्रीं वरदाभयाङ्कुशकशाः शुभ्रं कपालं गदां।\nशङ्खं चक्रमथारविन्दयुगलं हस्तैर्वहन्तीं भजे॥",
+          "hiMeaning": "अपने कर-कमलों में वरद, अभय मुद्रा, अंकुश, पाश, श्वेत कपाल, गदा, शंख, चक्र और दो कमल धारण करने वाली माँ गायत्री का मैं भजन करता हूँ।",
           "en": "I worship Mother Gayatri who holds the gestures of boon-giving and fearlessness, conch, discus, mace, and twin lotuses, bestowing clarity, peace, and righteous wisdom."
         }
       ]
@@ -271,92 +317,110 @@
           "badge": "Doha · दोहा १",
           "tag": "Opening",
           "hi": "जय गणपति सदगुण सदन, कविवर बदन कृपाल।\nविघ्न हरण मंगल करण, जय जय गिरिजालाल॥",
+          "hiMeaning": "सद्गुणों के धाम, सुंदर मुख वाले और कृपालु श्री गणपति की जय हो। विघ्नों को हरने और मंगल करने वाले हे माता पार्वती के लाल, आपकी जय हो।",
           "en": "Victory to Lord Ganapati, abode of noble virtues and compassionate countenance. Remover of obstacles and bestower of auspiciousness, glory to the beloved son of Girija."
         },
         {
           "badge": "Chaupai · चौपाई १",
           "hi": "जय जय जय गणपति गणराजू।\nमंगल भरण करण शुभ काजू॥",
+          "hiMeaning": "गणों के स्वामी श्री गणपति की बारंबार जय हो। आप सभी शुभ कार्यों को मंगलमय बनाने वाले हैं।",
           "en": "Victory, victory to Ganapati, sovereign of the Ganas, who fills every endeavor with auspicious grace."
         },
         {
           "badge": "Chaupai · चौपाई २",
           "hi": "जय गजबदन सदन सुखदाता।\nविश्व विनायक बुद्धि विधाता॥",
+          "hiMeaning": "हे गजानन, आप सुखों के धाम, समस्त संसार के विघ्नहर्ता और बुद्धि के विधाता हैं, आपकी जय हो।",
           "en": "Glory to the elephant-faced Lord, bestower of joy, remover of universal hindrances, and fountain of wisdom."
         },
         {
           "badge": "Chaupai · चौपाई ३",
           "hi": "वक्र तुण्ड शुचि शुण्ड सुहावन।\nतिलक त्रिपुण्ड भाल मन भावन॥",
+          "hiMeaning": "आपकी पवित्र और वक्र सूँड अत्यंत शोभायमान है तथा मस्तक पर त्रिपुंड तिलक मन को मोह लेने वाला है।",
           "en": "With a graceful curved trunk and radiant three-lined tilak adorning your forehead, you delight every devotee's heart."
         },
         {
           "badge": "Chaupai · चौपाई ४",
           "hi": "राजत मणि मुक्तन उर माला।\nस्वर्ण मुकुट शिर नयन विशाला॥",
+          "hiMeaning": "आपके वक्ष पर मणियों और मोतियों की माला सुशोभित है, सिर पर स्वर्ण मुकुट और नेत्र विशाल हैं।",
           "en": "A garland of gems and pearls rests upon your chest, a golden crown shines on your brow, and your large eyes beam with grace."
         },
         {
           "badge": "Chaupai · चौपाई ५",
           "hi": "पुस्तक पाणि कुठार त्रिशूलं।\nमोदक भोग सुगन्धित फूलं॥",
+          "hiMeaning": "आपके हाथों में पुस्तक, फरसा और त्रिशूल विराजते हैं तथा आपको मोदक का भोग व सुगंधित पुष्प प्रिय हैं।",
           "en": "Holding scriptures, axe, and trident in your hands, you accept fragrant blossoms and sweet modak offerings."
         },
         {
           "badge": "Chaupai · चौपाई ६",
           "hi": "सुन्दर पीताम्बर तन साजित।\nचरण पादुका मुनि मन राजित॥",
+          "hiMeaning": "आपके शरीर पर सुंदर पीतांबर सुशोभित है और आपकी चरण पादुकाएँ मुनियों के मन में बसी रहती हैं।",
           "en": "Draped in splendid yellow silk, your sacred sandals dwell in the contemplative hearts of sages."
         },
         {
           "badge": "Chaupai · चौपाई ७",
           "hi": "धनि शिवसुवन षडानन भ्राता।\nगौरी ललन विश्व-विख्याता॥",
+          "hiMeaning": "हे शिवपुत्र और स्वामी कार्तिकेय के भाई, आप धन्य हैं। माता गौरी के लाड़ले, आपकी महिमा विश्व भर में प्रसिद्ध है।",
           "en": "Blessed son of Lord Shiva and brother of Kartikeya, beloved child of Mother Gauri, renowned across all worlds."
         },
         {
           "badge": "Chaupai · चौपाई ८",
           "hi": "ऋद्धि-सिद्धि तव चंवर डुलावें।\nमूषक वाहन सोहत द्वारे॥",
+          "hiMeaning": "ऋद्धि और सिद्धि आपकी सेवा में चँवर डुलाती हैं तथा आपका मूषक वाहन द्वार पर शोभा पाता है।",
           "en": "Riddhi and Siddhi fan you in devotion, while your faithful mouse vahana attends gracefully at your threshold."
         },
         {
           "badge": "Chaupai · चौपाई ९",
           "hi": "कहौ जन्म शुभ कथा तुम्हारी।\nअति शुचि पावन मंगलकारी॥",
+          "hiMeaning": "मैं आपके पावन जन्म की शुभ कथा कहता हूँ, जो अत्यंत पवित्र और कल्याणकारी है।",
           "en": "Let me recount the sacred story of your divine manifestation, supremely pure, sanctifying, and auspicious."
         },
         {
           "badge": "Chaupai · चौपाई १०",
           "hi": "एक समय गिरिराज कुमारी।\nपुत्र हेतु तप कीन्हा भारी॥",
+          "hiMeaning": "एक समय गिरिराज हिमालय की पुत्री माता पार्वती ने पुत्र प्राप्ति के लिए कठोर तपस्या की।",
           "en": "Once Mother Parvati, daughter of the mountain king, performed intense austerity praying for a worthy son."
         },
         {
           "badge": "Chaupai · चौपाई ११",
           "hi": "भयो यज्ञ जब पूर्ण अनूपा।\nतब पहुंच्यो तुम धरि द्विज रूपा॥",
+          "hiMeaning": "जब उनका अनुपम यज्ञ पूर्ण हुआ, तब आप ब्राह्मण का रूप धारण कर वहाँ पधारे।",
           "en": "When her peerless sacred yajna reached completion, you arrived disguised as a humble scholar."
         },
         {
           "badge": "Chaupai · चौपाई १२",
           "hi": "अतिथि जानि कै गौरि सुखारी।\nबहुविधि सेवा करी तुम्हारी॥",
+          "hiMeaning": "आपको अतिथि जानकर माता गौरी अत्यंत प्रसन्न हुईं और उन्होंने अनेक प्रकार से आपकी सेवा की।",
           "en": "Welcoming you warmly as an honored guest, Mother Gauri served you with utmost reverence and devotion."
         },
         {
           "badge": "Chaupai · चौपाई १३",
           "hi": "अति प्रसन्न ह्वै तुम वर दीन्हा।\nमातु पुत्र हित जो तप कीन्हा॥",
+          "hiMeaning": "उनकी सेवा से अत्यंत प्रसन्न होकर आपने माता पार्वती को मनोवांछित पुत्र का वरदान प्रदान किया।",
           "en": "Deeply pleased, you granted her cherished boon, honoring the penance she had undertaken for a son."
         },
         {
           "badge": "Chaupai · चौपाई १४",
           "hi": "गणनायक गुण ज्ञान निधाना।\nपूजित प्रथम रूप भगवाना॥",
+          "hiMeaning": "हे गणनायक, आप गुण और ज्ञान के भंडार हैं और समस्त देवताओं में सबसे पहले पूजे जाते हैं।",
           "en": "Leader of the Ganas and treasure-house of virtue and wisdom, ordained to be worshipped first among all deities."
         },
         {
           "badge": "Chaupai · चौपाई १५",
           "hi": "अष्ट सिद्धि नव निधि सुखदाता।\nभक्तन संकट हरन विधाता॥",
+          "hiMeaning": "आप आठ सिद्धियों और नौ निधियों के दाता तथा भक्तों के सभी संकट हरने वाले विधाता हैं।",
           "en": "Bestower of the eight Siddhis and nine Nidhis, compassionate remover of every distress of your devotees."
         },
         {
           "badge": "Chaupai · चौपाई १६",
           "hi": "प्रथमहिं नाम लेत तव जोई।\nजग कहँ सकल काज सिध होई॥",
+          "hiMeaning": "जो व्यक्ति किसी भी कार्य के आरंभ में सबसे पहले आपका नाम लेता है, संसार में उसके सभी कार्य सिद्ध होते हैं।",
           "en": "Whoever invokes your auspicious name at the outset sees all righteous undertakings crowned with success."
         },
         {
           "badge": "Doha · समापन दोहा",
           "tag": "Closing",
           "hi": "श्री गणेश यह चालीसा, पाठ करै धर ध्यान।\nनित नव मंगल गृह बसै, लहे जगत सन्मान॥",
+          "hiMeaning": "जो श्री गणेश जी का ध्यान धरकर इस चालीसा का पाठ करता है, उसके घर में नित्य नया मंगल वास करता है और उसे संसार में सम्मान मिलता है।",
           "en": "Whoever recites this Shri Ganesh Chalisa with focused devotion enjoys ever-new auspiciousness at home and honor throughout the world."
         }
       ]
@@ -374,62 +438,74 @@
           "badge": "Doha · दोहा १",
           "tag": "Opening",
           "hi": "या देवी सर्वभूतेषु शक्तिरूपेण संस्थिता।\nनमस्तस्यै नमस्तस्यै, नमस्तस्यै नमो नमः॥",
+          "hiMeaning": "जो देवी समस्त प्राणियों में शक्ति के रूप में विद्यमान हैं, उन माँ जगदंबा को बारंबार नमस्कार है।",
           "en": "Salutations again and again to the Divine Mother who abides in all beings as supreme Shakti (cosmic power)."
         },
         {
           "badge": "Chalisa · चौपाई १",
           "hi": "नमो नमो दुर्गे सुख करनी।\nनमो नमो अम्बे दुःख हरनी॥",
+          "hiMeaning": "सुख प्रदान करने वाली माँ दुर्गा को नमस्कार है, और सभी दुःखों को हरने वाली माँ अंबे को बारंबार प्रणाम है।",
           "en": "Salutations again and again to Goddess Durga, bestower of joy; salutations to Mother Amba, remover of all sorrows."
         },
         {
           "badge": "Chalisa · चौपाई २",
           "hi": "निरंकार है ज्योति तुम्हारी।\nतिहूँ लोक फैली उजियारी॥",
+          "hiMeaning": "हे माँ, आपकी दिव्य ज्योति निराकार है और उसका उजाला तीनों लोकों में फैला हुआ है।",
           "en": "Formless is Your divine radiance, spreading pure illumination across all three worlds."
         },
         {
           "badge": "Chalisa · चौपाई ३",
           "hi": "शशि ललाट मुख महाविशाला।\nनेत्र लाल भृकुटि विकराला॥",
+          "hiMeaning": "आपके मस्तक पर चंद्रमा सुशोभित है, मुख तेजस्वी है और लाल नेत्र व भृकुटि दुष्टों को भयभीत करने वाले हैं।",
           "en": "With the crescent moon upon Your brow and radiant countenance, Your luminous eyes and fierce brows awe the wicked."
         },
         {
           "badge": "Chalisa · चौपाई ४",
           "hi": "रूप मातु को अधिक सुहावे।\nदरश करत जन अति सुख पावे॥",
+          "hiMeaning": "हे माता, आपका स्वरूप अत्यंत सौम्य और मनोहारी है, जिसके दर्शन कर भक्त परम सुख पाते हैं।",
           "en": "Your maternal form is exceedingly gracious; devotees attain boundless peace upon beholding You."
         },
         {
           "badge": "Chalisa · चौपाई ५",
           "hi": "तुम संसार शक्ति लै कीना।\nपालन हेतु अन्न धन दीना॥",
+          "hiMeaning": "आपने अपनी शक्ति से इस संसार की रचना की और सबके पालन के लिए अन्न तथा धन प्रदान किया।",
           "en": "Through Your divine Shakti You manifested the universe and nourish all creation with sustenance and prosperity."
         },
         {
           "badge": "Chalisa · चौपाई ६",
           "hi": "अन्नपूर्णा हुई जग पाला।\nतुम ही आदि सुन्दरी बाला॥",
+          "hiMeaning": "माँ अन्नपूर्णा का रूप धरकर आपने जगत का पालन किया; आप ही आदि शक्ति और परम सुंदरी हैं।",
           "en": "As Mother Annapurna You sustain the world; You are the primordial, ever-graceful Divine Mother."
         },
         {
           "badge": "Chalisa · चौपाई ७",
           "hi": "प्रलयकाल सब नाशन हारी।\nतुम गौरी शिवशंकर प्यारी॥",
+          "hiMeaning": "प्रलय के समय आप संपूर्ण सृष्टि को स्वयं में लीन करती हैं; आप ही भगवान शिवशंकर की प्रिय माँ गौरी हैं।",
           "en": "At cosmic dissolution You absorb all creation; You are Gauri, beloved consort of Lord Shiva."
         },
         {
           "badge": "Chalisa · चौपाई ८",
           "hi": "शिव योगी तुम्हरे गुण गावें।\nब्रह्मा विष्णु तुम्हें नित ध्यावें॥",
+          "hiMeaning": "भगवान शिव और सभी योगीजन आपका गुणगान करते हैं तथा ब्रह्मा और विष्णु नित्य आपका ध्यान करते हैं।",
           "en": "Shiva and yogis sing Your glories, while Brahma and Vishnu meditate upon You ceaselessly."
         },
         {
           "badge": "Chalisa · चौपाई ९",
           "hi": "केहरि वाहन सोहे भवानी।\nलांगुर वीर चलत अगवानी॥",
+          "hiMeaning": "हे माँ भवानी, आप सिंह वाहन पर विराजमान हैं और वीर हनुमान आपकी अगवानी में आगे चलते हैं।",
           "en": "Seated majestically upon Your lion mount, O Bhavani, brave Hanuman marches as Your vanguard."
         },
         {
           "badge": "Chalisa · चौपाई १०",
           "hi": "अष्टसिद्धि नव निधि की दाता।\nअस बर दीन राम को माता॥",
+          "hiMeaning": "आप आठों सिद्धियों और नौ निधियों की दाता हैं तथा भक्तों की सभी मनोकामनाएँ पूर्ण करती हैं।",
           "en": "Bestower of the eight Siddhis and nine Nidhis, compassionate Mother who fulfills the righteous prayers of devotees."
         },
         {
           "badge": "Doha · समापन दोहा",
           "tag": "Closing",
           "hi": "शरणागत रक्षा कर, भक्त रहे निःशंक।\nमैं आया तेरी शरण में, मातु लीजिए अंक॥",
+          "hiMeaning": "शरण में आए हुए की आप रक्षा करती हैं जिससे भक्त निर्भय रहता है। हे माँ, मैं आपकी शरण में आया हूँ, मुझे अपनी गोद में स्थान दें।",
           "en": "Protecting all who seek Your refuge, Your devotees live free of fear. I have come to Your shelter, O Mother—embrace me with grace."
         }
       ]
@@ -447,32 +523,38 @@
           "badge": "Stanza · श्लोक १",
           "tag": "Opening",
           "hi": "जटाटवीगलज्जलप्रवाहपावितस्थले\nगलेऽवलम्ब्य लम्बितां भुजङ्गतुङ्गमालिकाम्।\nडमड्डमड्डमड्डमन्निनादवड्डमर्वयं\nचकार चण्डताण्डवं तनोतु नः शिवः शिवम्॥",
+          "hiMeaning": "जटा रूपी सघन वन से प्रवाहित गंगाजल से पवित्र कंठ में विशाल सर्पों की माला धारण किए और डमरू के डम-डम निनाद के साथ प्रचंड तांडव करने वाले भगवान शिव हमारा कल्याण करें।",
           "en": "With His neck consecrated by the sacred Ganga flowing from the forest of His matted locks, and adorned with a garland of lofty serpents, Lord Shiva dances the cosmic Tandava to the thunderous beat of His damaru—may He bestow supreme auspiciousness upon us."
         },
         {
           "badge": "Stanza · श्लोक २",
           "hi": "जटाकटाहसम्भ्रमभ्रमन्निलिम्पनिर्झरी\nविलोलवीचिवल्लरीविराजमानमूर्धनि।\nधगद्धगद्धगज्ज्वलल्ललाटपट्टपावके\nकिशोरचन्द्रशेखरे रतिः प्रतिक्षणं मम॥",
+          "hiMeaning": "जिनके जटा-जूट में देवनदी गंगा की चंचल लहरें लहराती हैं, ललाट पर धधकती अग्नि है और सिर पर बाल चंद्रमा विराजमान है—उन शिव में मेरी प्रीति प्रतिक्षण बढ़ती रहे।",
           "en": "May my devotion dwell at every moment in Him whose head is graced by the surging waves of the celestial Ganga swirling in His matted locks, with blazing fire on His forehead and the crescent moon crowning His brow."
         },
         {
           "badge": "Stanza · श्लोक ३",
           "hi": "धराधरेन्द्रनन्दिनीविलासबन्धुबन्धुर\nस्फुरद्दिगन्तसन्ततिप्रमोदमानमानसे।\nकृपाकटाक्षधोरणीनिरुद्धदुर्धरापदि\nक्वचिद्दिगम्बरे मनो विनोदमेतु वस्तुनि॥",
+          "hiMeaning": "गिरिराज-नंदिनी पार्वती जी के साथ समस्त दिशाओं को आनंदित करने वाले तथा अपनी कृपा-दृष्टि से कठिन आपदाओं को रोकने वाले दिगंबर शिव में मेरा मन सदैव रमा रहे।",
           "en": "May my mind find delight in the sky-clad Lord whose heart rejoices in all creation alongside Goddess Parvati, and whose stream of compassionate glances wards off the gravest adversities."
         },
         {
           "badge": "Stanza · श्लोक ४",
           "hi": "जटाभुजङ्गपिङ्गलस्फुरत्फणामणिप्रभा\nकदम्बकुङ्कुमद्रवप्रलिप्तदिग्वधूमुखे।\nमदान्धसिन्धुरस्फुरत्त्वगुत्तरीयमेदुरे\nमनो विनोदमद्भुतं बिभर्तु भूतभर्तरि॥",
+          "hiMeaning": "जिनकी जटाओं में बसे सर्पों के मणियों की लाल आभा दिशाओं को रँगती है और जो गजचर्म धारण किए हैं—उन समस्त भूतों के स्वामी शिव में मेरा मन अद्भुत आनंद पाए।",
           "en": "May my mind rejoice in the Lord of all beings, illuminated by the golden-red jewel glow of the serpents in His locks and draped in the majestic hide of the elephant demon."
         },
         {
           "badge": "Stanza · श्लोक ५",
           "hi": "प्रफुल्लनीलपङ्कजप्रपञ्चकालिमप्रभा\nवलम्बिकण्ठकन्दलीरुचिप्रबद्धकन्धरम्।\nस्मरच्छिदं पुरच्छिदं भवच्छिदं मखच्छिदं\nगजच्छिदान्धकच्छिदं तमन्तकच्छिदं भजे॥",
+          "hiMeaning": "खिलते हुए नीलकमल जैसी आभा वाले नीलकंठ—जो कामदेव, त्रिपुर, संसार-बंधन, दक्षयज्ञ, गजासुर, अंधकासुर और यमराज का भी संहार करने वाले हैं—उन भगवान शिव का मैं भजन करता हूँ।",
           "en": "I worship Lord Shiva, whose throat gleams dark like blooming blue lotuses—destroyer of Kamadeva, Tripura, worldly bondage, Daksha's pride, Gajasura, Andhakasura, and even Death itself."
         },
         {
           "badge": "Stanza · श्लोक ६",
           "tag": "Phalashruti",
-          "hi": "पूजावसानसमये दशवक्त्रगीतं\nयः शम्भुपूजनपरं पठति प्रदोषे।\nतस्य स्थिरां रथगजेन्द्रतुरङ्गयुक्तां\nलक्ष्मीं सदैव सुमुखीं प्रददाति शम्भुः॥",
+          "hi": "पूजावसानसमये दशवक्त्रगीतं\nयः शम्भुपूजनपरं पठति प्रदोषे।\nतस्य स्थिरां रथगजेन्द्रतुरङ्गयुक्तां\nलक्ष्मीं सदैव सुमुखीं प्रददाति शम्भूः॥",
+          "hiMeaning": "प्रदोष काल में शिव पूजन की समाप्ति पर जो दशानन रावण द्वारा गाए इस स्तोत्र का पाठ करता है, भगवान शम्भु उसे सदैव स्थिर सुख, समृद्धि और अनुकूल लक्ष्मी प्रदान करते हैं।",
           "en": "Whoever recites this hymn composed by Ravana at the close of Shiva worship during Pradosha is blessed by Lord Shambhu with enduring grace, clarity, and auspicious prosperity."
         }
       ]
